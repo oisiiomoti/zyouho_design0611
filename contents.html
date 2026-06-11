@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>color collect dialy</title>
+  <link rel="stylesheet" href="style-contents.css">
+</head>
+
+<body>
+  <div id="wrap">
+    <header>
+      <div class="site-title">
+        <div class="site-title-img">
+          <a href="index.html"><img src="images/aicon.png" alt="ロゴ"></a>
+        </div>
+        <div class="site-title-text">
+          <h1>毎日いろあつめ</h1>
+        </div>
+      </div>
+
+      <input type="checkbox" id="navBtn">
+      <label for="navBtn" class="open"><span></span></label>
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="contents.html">CONTENTS</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+
+    <div class="wrapper">
+      <input type="radio" id="tab-all" name="element-tab" checked>
+      <input type="radio" id="tab-1" name="element-tab">
+      <input type="radio" id="tab-2" name="element-tab">
+      <input type="radio" id="tab-3" name="element-tab">
+
+      <nav class="sidebar">
+        <label for="tab-all" class="nav-item filter btn-all">フィルター (全て)</label>
+        <label for="tab-1" class="nav-item btn-1">要素 1</label>
+        <label for="tab-2" class="nav-item btn-2">要素 2</label>
+        <label for="tab-3" class="nav-item btn-3">要素 3</label>
+      </nav>
+
+      <div class="main-content">
+
+        <main class="grid-container panel-all">
+          <div class="content-item">全コンテンツ 1</div>
+          <div class="content-item">全コンテンツ 2</div>
+          <div class="content-item">全コンテンツ 3</div>
+          <div class="content-item">全コンテンツ 4</div>
+          <div class="content-item">全コンテンツ 5</div>
+        </main>
+
+        <main class="grid-container panel-1">
+          <div class="content-item">要素1のコンテンツ A</div>
+          <div class="content-item">要素1のコンテンツ B</div>
+          <div class="content-item">要素1のコンテンツ C</div>
+        </main>
+
+        <main class="grid-container panel-2">
+          <div class="content-item">要素2のコンテンツ X</div>
+          <div class="content-item">要素2のコンテンツ Y</div>
+        </main>
+
+        <main class="grid-container panel-3">
+          <div class="content-item">要素3のコンテンツ 1</div>
+          <div class="content-item">要素3のコンテンツ 2</div>
+        </main>
+
+      </div>
+      <footer>
+        <p>© mainichi iroatume 2026</p>
+      </footer>
+    </div>
+</body>
